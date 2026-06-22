@@ -1,0 +1,16 @@
+name: Add / update a model
+description: Suggest a new open media model or a correction
+labels: ["entry"]
+body:
+  - type: input
+    id: name
+    attributes: { label: Model name }
+    validations: { required: true }
+  - type: input
+    id: repo
+    attributes: { label: Model card / repo URL }
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes: { label: Org, category, license, commercial use? }
+    validations: { required: true }
