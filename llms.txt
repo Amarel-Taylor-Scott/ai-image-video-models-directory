@@ -1,0 +1,19 @@
+# Open Image & Video Models Directory
+
+> Curated, machine-readable registry and pure-stdlib Python CLI (`model-dir`) cataloging downloadable open-weight generative media models across text-to-image, text/image-to-video, spatial editing and conditioning, and image-to-3D reconstruction, including commercial-use license indicators.
+
+## Core Documentation & Entry Points
+
+- [README.md](README.md): Categorized open-weight media model tables, license and commercial-use flags, selection rules of thumb, and CLI quick-start commands.
+- [SKILL.md](SKILL.md): Agent skill workflow and guardrails for querying, exporting, and maintaining the open media models catalog.
+- [data.py](data.py): Typed `Model` and `Category` registry (`MODELS`).
+- [main.py](main.py): Zero-dependency CLI (`list`, `search`, `categories`, `stats`, `export`, `generate`, `version`).
+- [report.py](report.py): Deterministic `README.md` generator synchronized with `data.py`.
+- [CONTRIBUTING.md](CONTRIBUTING.md): License verification and submission checklist for new open-weight media models.
+
+## Related Open-Core & Hosted Ecosystem
+
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib composable Analog 0-100 Epistemic Org Brain generator with 37+ CLI subcommands, Obsidian vault sync, and STDIO + HTTP `/mcp/v1` MCP server.
+- [Interactive Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Browser-based Analog 0-100 Confidence, Signal Strength, and Contention playgrounds.
+- [Teleion Labs Policy Contradiction Grader](https://teleionlabs.com/grader): Evaluate organizational policy contention on continuous 0-100 epistemic scales.
+- [Teleion Labs Hosted Plans & Pricing](https://teleionlabs.com/pricing): Managed Analog Org Brain and Policy Contradiction Shield tiers.

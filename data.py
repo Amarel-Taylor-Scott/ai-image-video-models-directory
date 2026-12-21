@@ -1,13 +1,13 @@
-"""Open Image & Video Models Directory — curated registry.
+"""Open Image & Video Models Directory - curated registry.
 
-A catalog of OPEN-WEIGHT generative media models — text-to-image, text/image-to-
-video, image editing/control, and image-to-3D — that you can download and run
+A catalog of OPEN-WEIGHT generative media models - text-to-image, text/image-to-
+video, image editing/control, and image-to-3D - that you can download and run
 yourself. This is distinct from an *image-generation API* directory: here the
 entries are downloadable model weights, not hosted endpoints. No weights or
-third-party code are vendored here — only links and metadata.
+third-party code are vendored here - only links and metadata.
 
 Each entry records: name, organization, category, license, whether the license
-permits commercial use (best-effort — ALWAYS read the actual license), a short
+permits commercial use (best-effort - ALWAYS read the actual license), a short
 note, and a repo/model-card link. Specs reflect public info at time of writing.
 Curation is best-effort and community-correctable via PRs; uncertain entries are
 omitted rather than guessed.
@@ -48,8 +48,8 @@ class Model:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public open-weight media models (links only).
-# Licenses incl. non-commercial / community variants — verify before use.
+# Registry - curated, public open-weight media models (links only).
+# Licenses incl. non-commercial / community variants - verify before use.
 # ---------------------------------------------------------------------------
 MODELS: list[Model] = [
     # --- Text-to-image ---

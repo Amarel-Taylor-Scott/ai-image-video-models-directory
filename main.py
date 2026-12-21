@@ -1,4 +1,4 @@
-"""Open Image & Video Models Directory — CLI.
+"""Open Image & Video Models Directory - CLI.
 
 Search, filter, and export a curated registry of open-weight generative media
 models, and regenerate the README from it.
