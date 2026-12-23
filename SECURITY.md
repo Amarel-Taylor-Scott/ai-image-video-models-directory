@@ -5,5 +5,5 @@ network calls, no secrets, no model execution.
 
 ## Reporting
 
-Email **amarel.taylor.s@gmail.com** for any security concern (e.g. a listed link
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/ai-image-video-models-directory/security/advisories/new) for any security concern (e.g. a listed link
 pointing to a malicious project) rather than opening a public issue.
