@@ -1,0 +1,22 @@
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:genmoai/mochi", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:guoyww/animatediff", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:hpcaitech/open-sora", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:instantx-research/instantid", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:lllyasviel/controlnet", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:microsoft/trellis", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:tencent-ailab/ip-adapter", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:tencent-hunyuan/hunyuan3d-2", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:tencent/hunyuanvideo", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:thudm/cogvideo", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:vast-ai-research/triposr", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:vectorspacelab/omnigen", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "to": "github:wan-video/wan2.1", "kind": "related_to", "strength": 70, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory/README.md#at-a-glance", "to": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory/README.md#choosing-one-rules-of-thumb", "to": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory/README.md#related-open-core--hosted-ecosystem", "to": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory/SKILL.md", "to": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory/data.py", "to": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory/main.py", "to": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory/report.py", "to": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/ai-image-video-models-directory/tests", "to": "github:Amarel-Taylor-Scott/ai-image-video-models-directory", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
